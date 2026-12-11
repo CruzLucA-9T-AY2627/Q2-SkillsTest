@@ -1,0 +1,60 @@
+a{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    border: 2px solid #87a8a8;  
+    max-width: fit-content;
+    max-height: fit-content;
+    
+}
+
+.form-control:invalid,
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+  border-color: #ced4da !important;          /* normal gray border */
+  background-image: none !important;         /* remove the red ❗ icon */
+  box-shadow: none !important;
+}
+
+/* Hide the red error message */
+.invalid-feedback,
+.was-validated .form-control:invalid ~ .invalid-feedback,
+.form-control.is-invalid ~ .invalid-feedback {
+  display: none !important;
+  color: inherit;
+}
+
+h3{
+    margin-left: 10px;
+}
+
+.form-control{
+    height: 30px;
+    padding: 0.25rem;
+    line-height: 1.4;
+    max-width: 50%;
+}
+
+div{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+form{
+    background-color: azure;
+}
+
+body{
+    background-image: url("https://obmontessori.orangeapps.ph/landing/obmontessori/images/laspinas.jpg");
+    background-size: cover;
+    background-position: center;
+  }
